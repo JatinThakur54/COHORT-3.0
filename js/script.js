@@ -159,10 +159,31 @@
 //     console.log('hello people');
 // })()
 
-(()=>console.log('Hello'))();
-(()=>console.log('Hello people'))();
+// (()=>console.log('Hello'))();
+// (()=>console.log('Hello people'))();
 
-var a=()=>{
-console.log('hello pro player')
-}
-a()
+// var a=()=>{
+// console.log('hello pro player')
+// }
+// a()
+
+// function bc(a,b){
+//     return a+b;
+// }
+//  console.log(bc(1)) this returns nan as (1 is number where as 2 value is not defined so it displays Undefined so it call it NaN  we cant add number and a String)
+//  console.log(bc(1,3)) works
+//  console.log(1,3,3)3 is ignored so it wont work only two variables are defined
+
+// this is callback use of function
+// function footPath(f){
+//     console.log("hey i am footpath",f)
+// }
+// function mainRoad(len,a){
+//     console.log("hey this is main",len)
+//     a(len/10)
+// }
+
+// mainRoad(88,footPath)
+
+
+
