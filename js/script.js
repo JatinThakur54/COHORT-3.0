@@ -1,0 +1,168 @@
+// Datatypes-
+// -Premitive
+//  Number  any number is number
+//  String  h hello these are strings
+//  Boolean true false
+//  undefined
+//  null
+//  BigInt
+//  Symbol
+// only one thing can be added
+// these cant be changed
+
+// -Non-Primitive
+//   Object
+//   Array
+//   function
+// alert
+// confirm
+// prompt
+// var a =Number(prompt("Enter Any Number"))
+// var b =Number(prompt("Enter Any Number"))
+// console.log(a>b)
+// conditional
+// var age = Number(prompt("Enter Your age"))
+// if(age>=18){
+//     console.log("You can vote")
+// }
+// else{
+//     console.log('You cant vote')
+// }
+// var num= Number(prompt("Enter Any Number"))
+
+// console.log(num)
+// var a=1
+// while(a<=10){
+//     console.log(num+'x'+a+'='+num*a)
+//     a++
+// }
+
+// do {
+//   var pass = prompt("Enter Your Password");
+// } while (pass != 1234);
+
+// console.log("Welcome;");
+
+// var a =10
+
+// var s ="jello"
+// s=s.toUpperCase()
+//  console.log(s)
+
+// function getGrade(score) {
+//   if (score >= 90 && score <= 100) return "A";
+//   if (score >= 80 && score <= 89) return "B";
+//   if (score >= 70 && score <= 79) return "C";
+//   if (score >= 60 && score <= 69) return "D";
+//   if (score >= 33 && score <= 59) return "E";
+//   if (score >= 0 && score <= 32) return "Fail";
+//     return "Invalid marks";
+
+// }
+// console.log(getGrade(99));
+
+// rock paper scissors game
+// function rps(user,computer){
+//     if (user===computer)return"draw";
+// if ( user==="rock" && computer==="scissor") return "user";
+// if ( user==="scissor" && computer==="paper") return "user";
+// if ( user==="paper" && computer==="rock") return "user";
+//     return "computer"
+// }
+// rps("rock","scissor")
+
+// table of 5
+// for (let i = 1; i < 11; i++){
+//     console.log(`8 * ${i} = ${8 * i}`);
+
+// }
+
+// sum of numbers 1 to 100
+// let sum =0;
+// for ( let i =1 ; i<101; i++){
+// sum = sum + i
+
+// }console.log(sum)
+
+// print number btw 1 to 50 that are divisible by 3
+
+// for ( let i=1; i<51; i++){
+//     if (i%3===0){
+//         console.log(i)
+//     };
+
+// }
+
+// ask user for Number is either even or odd
+// let val =prompt("Enter Any Number");
+// for(let i=1; i<=val; i++){
+//     if  (i % 2===0){
+//         console.log(`${i} is even`)
+
+//     }
+//     else{
+//         console.log(`${i} is odd`)
+//     }
+// }
+
+// divide by 3 and 5 in range of 100
+// for (let i=1; i<101;i++){
+//     if (i%3===0 && i%5===0){
+//         console.log(i)
+//     }
+
+// }
+
+// break and continue
+// loop stop multiple of 1 to 100
+// for (let i = 1; i < 101; i++) {
+//   console.log(i);
+//   if (i % 7 === 0) {
+//     break;
+//   }
+// }
+
+
+// skip
+// for (let i=1; i<21;i++)
+// {
+//     if(i%3===0)continue;
+//     console.log(i)
+// }
+// print 5 odd numbers only 
+// let count =0;
+// for (let i=1; i<101;i++)
+// {
+//     if(i%2===1){
+//         count++;
+//         console.log(i)
+//     }
+//     if (count===5)break;
+// }
+// let count =0;
+// for (let i=1; i<31;i++)
+// {
+//   if (i %3===0){
+//     count++;
+//   }
+// } console.log(count)
+
+// for (let i =1; i<51;i++){
+// if(i%5===0){
+// console.log(i);}
+// }
+ 
+// functions
+
+// IIFE immediately invoked function expression This is used to create a private scope variable
+// (function(){
+//     console.log('hello people');
+// })()
+
+(()=>console.log('Hello'))();
+(()=>console.log('Hello people'))();
+
+var a=()=>{
+console.log('hello pro player')
+}
+a()
