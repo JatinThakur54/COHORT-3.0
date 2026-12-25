@@ -207,3 +207,39 @@
 // console.log(arr)
 // let j= [10,20.2,'jatin',[10,20,30,40,5,0]]
 // console.log(j)
+
+
+// let arr = [10,20,30,40,50,60,70,80,90,100]
+// console.log(arr)
+// arr.reverse()
+// console.log(arr)
+
+// let array= [1,15,46,57,633,71,15,64,67,99,68,526,21,56,44,62]
+// console.log(array)
+// array.sort()
+// console.log(array)
+// array.sort((a,b)=>a-b)
+// console.log(array)
+// let a= [ 10,20,30,40,60,70,80]
+
+// for (let i=0;i<a.length;i++){
+//     console.log(a[i])
+// }
+
+// for (value of a ){
+//     console.log(value)
+// }
+// let arr =[10,20,30,40,50]
+//  let a = arr.slice(2,4)
+//  let b =[1,2,3,4,5,6,7,8,9,10]
+// console.log(a)
+// let bc =arr.concat(b)
+// console.log(bc)
+// let arr2 = b.includes(2)
+// console.log(arr2)
+// let arr1 = [10,20,30,40]
+// console.log(arr1)
+// let arr3=[...arr1]
+// arr3.push(99)
+// console.log(arr3)
+// console.log(arr1)
