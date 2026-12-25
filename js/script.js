@@ -187,3 +187,23 @@
 
 
 
+// an array is an ordered list of  values  . It's how we store  collections in java script
+
+// let arr = [10,20,30,40,50]
+// arr.push(88) add new elem at last
+
+// console.log(arr)
+// arr.pop() remove Element from last
+// console.log(arr)
+// arr.unshift(1) add at first Element
+// console.log(arr)
+// arr.shift()remove at first
+// console.log(arr)
+// arr.splice(3,1,88) remove or add anywhere (index,deletecount,add)
+// console.log(arr)
+// let arr = [10,20,30,40,50]
+// console.log(arr)
+// arr[10]=80
+// console.log(arr)
+// let j= [10,20.2,'jatin',[10,20,30,40,5,0]]
+// console.log(j)
