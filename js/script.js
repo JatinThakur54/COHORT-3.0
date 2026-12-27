@@ -243,3 +243,14 @@
 // arr3.push(99)
 // console.log(arr3)
 // console.log(arr1)
+
+// foreach - use for  iteration
+// map - transform
+// filter - filter 
+// reduce - reduce
+
+let arr = [10,20,30,40,50,60 ]
+let run = ()=>{
+    console.log("hello")
+}
+arr.forEach(run)
